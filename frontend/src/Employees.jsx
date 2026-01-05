@@ -99,7 +99,7 @@ const Employees = () => {
                   <td>{employee.phone || 'N/A'}</td>
                   <td>{employee.position}</td>
                   <td>{employee.department}</td>
-                  <td>${employee.salary?.toLocaleString() || 'N/A'}</td>
+                  <td>₱{employee.salary?.toLocaleString() || 'N/A'}</td>
                   <td>
                     <div className="action-buttons">
                       <button
